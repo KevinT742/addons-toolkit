@@ -4,6 +4,6 @@
 	"version": "0.1.0",
 	"minAppVersion": "1.13.0",
 	"description": "Scaffold project for building and testing addons with the official toolchain.",
-	"author": "ObsidianAddons",
+	"author": "KevinT742",
 	"isDesktopOnly": false
 }

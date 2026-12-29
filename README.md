@@ -1,6 +1,6 @@
 # Addons Toolkit
 
-ObsidianAddons 工作区的插件工程骨架（本地开发用）。本仓库同时充当**可发布的插件模板**：发布前请替换 `manifest.json` 中的 `id`、`name`、`description`、`author` 与 `fundingUrl`。
+ObsidianAddons 工作区的插件工程骨架（本地开发用）。本仓库同时充当**可发布的插件模板**：发布前请替换 `manifest.json` 中的 `id`、`name`、`description` 与 `fundingUrl`（`author` 已设为 `KevinT742`）。
 
 - 开发规范（必读）：`../../参考/Obsidian插件开发规范.md`
 - 环境搭建指南：`../../参考/开发环境搭建指南.md`
